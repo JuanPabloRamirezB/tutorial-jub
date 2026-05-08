@@ -1,0 +1,5730 @@
+[
+  {
+    "name": "Dimensión Espacial — México",
+    "value": "SPATIAL_MX",
+    "catalog_type": "SPATIAL",
+    "description": "Jerarquía geográfica: País → Estado → Municipio (fuente: INEGI)",
+    "items": [
+      {
+        "name": "México",
+        "value": "MX",
+        "code": 0,
+        "value_type": "STRING",
+        "description": "República Mexicana",
+        "temporal_value": null,
+        "aliases": [
+          {
+            "value": "MEX",
+            "value_type": "STRING",
+            "description": "Código ISO 3166-1 alpha-3"
+          },
+          {
+            "value": "484",
+            "value_type": "NUMBER",
+            "description": "Código numérico ISO 3166-1"
+          }
+        ],
+        "children": [
+          {
+            "name": "Aguascalientes",
+            "value": "MX_01",
+            "code": 1,
+            "value_type": "STRING",
+            "description": "Estado de Aguascalientes, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "01",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Aguascalientes",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "AGUASCALIENTES",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Aguascalientes",
+                "value": "MX_01_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Aguascalientes, Aguascalientes",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Aguascalientes",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AGUASCALIENTES",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Baja California",
+            "value": "MX_02",
+            "code": 2,
+            "value_type": "STRING",
+            "description": "Estado de Baja California, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "02",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Baja California",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "BAJA_CALIFORNIA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Ensenada",
+                "value": "MX_02_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Ensenada, Baja California",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ensenada",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ENSENADA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Mexicali",
+                "value": "MX_02_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Mexicali, Baja California",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Mexicali",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MEXICALI",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Playas de Rosarito",
+                "value": "MX_02_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Playas de Rosarito, Baja California",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Playas de Rosarito",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PLAYAS_DE_ROSARITO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Baja California Sur",
+            "value": "MX_03",
+            "code": 3,
+            "value_type": "STRING",
+            "description": "Estado de Baja California Sur, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "03",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Baja California Sur",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "BAJA_CALIFORNIA_SUR",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "La Paz",
+                "value": "MX_03_003",
+                "code": 3,
+                "value_type": "STRING",
+                "description": "Municipio de La Paz, Baja California Sur",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "003",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "La Paz",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LA_PAZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Campeche",
+            "value": "MX_04",
+            "code": 4,
+            "value_type": "STRING",
+            "description": "Estado de Campeche, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "04",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Campeche",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "CAMPECHE",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Campeche",
+                "value": "MX_04_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Campeche, Campeche",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Campeche",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CAMPECHE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Carmen",
+                "value": "MX_04_003",
+                "code": 3,
+                "value_type": "STRING",
+                "description": "Municipio de Carmen, Campeche",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "003",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Carmen",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CARMEN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Coahuila de Zaragoza",
+            "value": "MX_05",
+            "code": 5,
+            "value_type": "STRING",
+            "description": "Estado de Coahuila de Zaragoza, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "05",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Coahuila de Zaragoza",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "COAHUILA_DE_ZARAGOZA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cuatro Ciénegas",
+                "value": "MX_05_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Cuatro Ciénegas, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuatro Ciénegas",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUATRO_CI_NEGAS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Frontera",
+                "value": "MX_05_010",
+                "code": 10,
+                "value_type": "STRING",
+                "description": "Municipio de Frontera, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "010",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Frontera",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "FRONTERA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Monclova",
+                "value": "MX_05_018",
+                "code": 18,
+                "value_type": "STRING",
+                "description": "Municipio de Monclova, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "018",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Monclova",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MONCLOVA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Nava",
+                "value": "MX_05_022",
+                "code": 22,
+                "value_type": "STRING",
+                "description": "Municipio de Nava, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "022",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Nava",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NAVA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ramos Arizpe",
+                "value": "MX_05_027",
+                "code": 27,
+                "value_type": "STRING",
+                "description": "Municipio de Ramos Arizpe, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "027",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ramos Arizpe",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "RAMOS_ARIZPE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Sabinas",
+                "value": "MX_05_028",
+                "code": 28,
+                "value_type": "STRING",
+                "description": "Municipio de Sabinas, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "028",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Sabinas",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SABINAS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Saltillo",
+                "value": "MX_05_030",
+                "code": 30,
+                "value_type": "STRING",
+                "description": "Municipio de Saltillo, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "030",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Saltillo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SALTILLO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Torreón",
+                "value": "MX_05_035",
+                "code": 35,
+                "value_type": "STRING",
+                "description": "Municipio de Torreón, Coahuila de Zaragoza",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "035",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Torreón",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TORRE_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Colima",
+            "value": "MX_06",
+            "code": 6,
+            "value_type": "STRING",
+            "description": "Estado de Colima, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "06",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Colima",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "COLIMA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Colima",
+                "value": "MX_06_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Colima, Colima",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Colima",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COLIMA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ixtlahuacán",
+                "value": "MX_06_006",
+                "code": 6,
+                "value_type": "STRING",
+                "description": "Municipio de Ixtlahuacán, Colima",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "006",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ixtlahuacán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IXTLAHUAC_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Manzanillo",
+                "value": "MX_06_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Manzanillo, Colima",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Manzanillo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MANZANILLO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tecomán",
+                "value": "MX_06_009",
+                "code": 9,
+                "value_type": "STRING",
+                "description": "Municipio de Tecomán, Colima",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "009",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tecomán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TECOM_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Chiapas",
+            "value": "MX_07",
+            "code": 7,
+            "value_type": "STRING",
+            "description": "Estado de Chiapas, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "07",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Chiapas",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "CHIAPAS",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Juárez",
+                "value": "MX_07_048",
+                "code": 48,
+                "value_type": "STRING",
+                "description": "Municipio de Juárez, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "048",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Juárez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "JU_REZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ostuacán",
+                "value": "MX_07_062",
+                "code": 62,
+                "value_type": "STRING",
+                "description": "Municipio de Ostuacán, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "062",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ostuacán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "OSTUAC_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Pichucalco",
+                "value": "MX_07_068",
+                "code": 68,
+                "value_type": "STRING",
+                "description": "Municipio de Pichucalco, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "068",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Pichucalco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PICHUCALCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Reforma",
+                "value": "MX_07_074",
+                "code": 74,
+                "value_type": "STRING",
+                "description": "Municipio de Reforma, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "074",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Reforma",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "REFORMA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tapachula",
+                "value": "MX_07_089",
+                "code": 89,
+                "value_type": "STRING",
+                "description": "Municipio de Tapachula, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "089",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tapachula",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TAPACHULA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tuxtla Gutiérrez",
+                "value": "MX_07_101",
+                "code": 101,
+                "value_type": "STRING",
+                "description": "Municipio de Tuxtla Gutiérrez, Chiapas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "101",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tuxtla Gutiérrez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TUXTLA_GUTI_RREZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Chihuahua",
+            "value": "MX_08",
+            "code": 8,
+            "value_type": "STRING",
+            "description": "Estado de Chihuahua, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "08",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Chihuahua",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "CHIHUAHUA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Aquiles Serdán",
+                "value": "MX_08_004",
+                "code": 4,
+                "value_type": "STRING",
+                "description": "Municipio de Aquiles Serdán, Chihuahua",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "004",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Aquiles Serdán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AQUILES_SERD_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Chihuahua",
+                "value": "MX_08_019",
+                "code": 19,
+                "value_type": "STRING",
+                "description": "Municipio de Chihuahua, Chihuahua",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "019",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Chihuahua",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CHIHUAHUA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Hidalgo del Parral",
+                "value": "MX_08_032",
+                "code": 32,
+                "value_type": "STRING",
+                "description": "Municipio de Hidalgo del Parral, Chihuahua",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "032",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Hidalgo del Parral",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HIDALGO_DEL_PARRAL",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Juárez",
+                "value": "MX_08_037",
+                "code": 37,
+                "value_type": "STRING",
+                "description": "Municipio de Juárez, Chihuahua",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "037",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Juárez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "JU_REZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ocampo",
+                "value": "MX_08_051",
+                "code": 51,
+                "value_type": "STRING",
+                "description": "Municipio de Ocampo, Chihuahua",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "051",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ocampo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "OCAMPO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ciudad de México",
+            "value": "MX_09",
+            "code": 9,
+            "value_type": "STRING",
+            "description": "Estado de Ciudad de México, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "09",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Ciudad de México",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "CIUDAD_DE_M_XICO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Azcapotzalco",
+                "value": "MX_09_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Azcapotzalco, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Azcapotzalco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AZCAPOTZALCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Iztacalco",
+                "value": "MX_09_006",
+                "code": 6,
+                "value_type": "STRING",
+                "description": "Municipio de Iztacalco, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "006",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Iztacalco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IZTACALCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Iztapalapa",
+                "value": "MX_09_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Iztapalapa, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Iztapalapa",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IZTAPALAPA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Álvaro Obregón",
+                "value": "MX_09_010",
+                "code": 10,
+                "value_type": "STRING",
+                "description": "Municipio de Álvaro Obregón, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "010",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Álvaro Obregón",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LVARO_OBREG_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Xochimilco",
+                "value": "MX_09_013",
+                "code": 13,
+                "value_type": "STRING",
+                "description": "Municipio de Xochimilco, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "013",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Xochimilco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "XOCHIMILCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Benito Juárez",
+                "value": "MX_09_014",
+                "code": 14,
+                "value_type": "STRING",
+                "description": "Municipio de Benito Juárez, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "014",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Benito Juárez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "BENITO_JU_REZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuauhtémoc",
+                "value": "MX_09_015",
+                "code": 15,
+                "value_type": "STRING",
+                "description": "Municipio de Cuauhtémoc, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "015",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuauhtémoc",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUHT_MOC",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Miguel Hidalgo",
+                "value": "MX_09_016",
+                "code": 16,
+                "value_type": "STRING",
+                "description": "Municipio de Miguel Hidalgo, Ciudad de México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "016",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Miguel Hidalgo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MIGUEL_HIDALGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Durango",
+            "value": "MX_10",
+            "code": 10,
+            "value_type": "STRING",
+            "description": "Estado de Durango, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "10",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Durango",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "DURANGO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Durango",
+                "value": "MX_10_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Durango, Durango",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Durango",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "DURANGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Gómez Palacio",
+                "value": "MX_10_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Gómez Palacio, Durango",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Gómez Palacio",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "G_MEZ_PALACIO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Guanajuato",
+            "value": "MX_11",
+            "code": 11,
+            "value_type": "STRING",
+            "description": "Estado de Guanajuato, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "11",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Guanajuato",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "GUANAJUATO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Apaseo el Grande",
+                "value": "MX_11_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Apaseo el Grande, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Apaseo el Grande",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "APASEO_EL_GRANDE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Celaya",
+                "value": "MX_11_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Celaya, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Celaya",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CELAYA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Irapuato",
+                "value": "MX_11_017",
+                "code": 17,
+                "value_type": "STRING",
+                "description": "Municipio de Irapuato, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "017",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Irapuato",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IRAPUATO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "León",
+                "value": "MX_11_020",
+                "code": 20,
+                "value_type": "STRING",
+                "description": "Municipio de León, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "020",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "León",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LE_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Salamanca",
+                "value": "MX_11_027",
+                "code": 27,
+                "value_type": "STRING",
+                "description": "Municipio de Salamanca, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "027",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Salamanca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SALAMANCA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Silao de la Victoria",
+                "value": "MX_11_037",
+                "code": 37,
+                "value_type": "STRING",
+                "description": "Municipio de Silao de la Victoria, Guanajuato",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "037",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Silao de la Victoria",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SILAO_DE_LA_VICTORIA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Guerrero",
+            "value": "MX_12",
+            "code": 12,
+            "value_type": "STRING",
+            "description": "Estado de Guerrero, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "12",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Guerrero",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "GUERRERO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Acapulco de Juárez",
+                "value": "MX_12_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Acapulco de Juárez, Guerrero",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Acapulco de Juárez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ACAPULCO_DE_JU_REZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Iguala de la Independencia",
+                "value": "MX_12_035",
+                "code": 35,
+                "value_type": "STRING",
+                "description": "Municipio de Iguala de la Independencia, Guerrero",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "035",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Iguala de la Independencia",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IGUALA_DE_LA_INDEPENDENCIA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Hidalgo",
+            "value": "MX_13",
+            "code": 13,
+            "value_type": "STRING",
+            "description": "Estado de Hidalgo, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "13",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Hidalgo",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "HIDALGO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Atitalaquia",
+                "value": "MX_13_010",
+                "code": 10,
+                "value_type": "STRING",
+                "description": "Municipio de Atitalaquia, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "010",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Atitalaquia",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ATITALAQUIA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Atotonilco de Tula",
+                "value": "MX_13_013",
+                "code": 13,
+                "value_type": "STRING",
+                "description": "Municipio de Atotonilco de Tula, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "013",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Atotonilco de Tula",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ATOTONILCO_DE_TULA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Huichapan",
+                "value": "MX_13_029",
+                "code": 29,
+                "value_type": "STRING",
+                "description": "Municipio de Huichapan, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "029",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Huichapan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HUICHAPAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Pachuca de Soto",
+                "value": "MX_13_048",
+                "code": 48,
+                "value_type": "STRING",
+                "description": "Municipio de Pachuca de Soto, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "048",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Pachuca de Soto",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PACHUCA_DE_SOTO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Agustín Tlaxiaca",
+                "value": "MX_13_052",
+                "code": 52,
+                "value_type": "STRING",
+                "description": "Municipio de San Agustín Tlaxiaca, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "052",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Agustín Tlaxiaca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_AGUST_N_TLAXIACA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tula de Allende",
+                "value": "MX_13_076",
+                "code": 76,
+                "value_type": "STRING",
+                "description": "Municipio de Tula de Allende, Hidalgo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "076",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tula de Allende",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TULA_DE_ALLENDE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Jalisco",
+            "value": "MX_14",
+            "code": 14,
+            "value_type": "STRING",
+            "description": "Estado de Jalisco, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "14",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Jalisco",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "JALISCO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Guadalajara",
+                "value": "MX_14_039",
+                "code": 39,
+                "value_type": "STRING",
+                "description": "Municipio de Guadalajara, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "039",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Guadalajara",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GUADALAJARA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Poncitlán",
+                "value": "MX_14_066",
+                "code": 66,
+                "value_type": "STRING",
+                "description": "Municipio de Poncitlán, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "066",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Poncitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PONCITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "El Salto",
+                "value": "MX_14_070",
+                "code": 70,
+                "value_type": "STRING",
+                "description": "Municipio de El Salto, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "070",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "El Salto",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "EL_SALTO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Pedro Tlaquepaque",
+                "value": "MX_14_098",
+                "code": 98,
+                "value_type": "STRING",
+                "description": "Municipio de San Pedro Tlaquepaque, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "098",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Pedro Tlaquepaque",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_PEDRO_TLAQUEPAQUE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Zapopan",
+                "value": "MX_14_120",
+                "code": 120,
+                "value_type": "STRING",
+                "description": "Municipio de Zapopan, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "120",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Zapopan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ZAPOPAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Zapotiltic",
+                "value": "MX_14_121",
+                "code": 121,
+                "value_type": "STRING",
+                "description": "Municipio de Zapotiltic, Jalisco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "121",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Zapotiltic",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ZAPOTILTIC",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "México",
+            "value": "MX_15",
+            "code": 15,
+            "value_type": "STRING",
+            "description": "Estado de México, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "15",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "México",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "M_XICO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Apaxco",
+                "value": "MX_15_010",
+                "code": 10,
+                "value_type": "STRING",
+                "description": "Municipio de Apaxco, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "010",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Apaxco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "APAXCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Atlacomulco",
+                "value": "MX_15_014",
+                "code": 14,
+                "value_type": "STRING",
+                "description": "Municipio de Atlacomulco, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "014",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Atlacomulco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ATLACOMULCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuautitlán",
+                "value": "MX_15_024",
+                "code": 24,
+                "value_type": "STRING",
+                "description": "Municipio de Cuautitlán, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "024",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuautitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUTITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ecatepec de Morelos",
+                "value": "MX_15_033",
+                "code": 33,
+                "value_type": "STRING",
+                "description": "Municipio de Ecatepec de Morelos, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "033",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ecatepec de Morelos",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ECATEPEC_DE_MORELOS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Lerma",
+                "value": "MX_15_051",
+                "code": 51,
+                "value_type": "STRING",
+                "description": "Municipio de Lerma, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "051",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Lerma",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LERMA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tlalnepantla de Baz",
+                "value": "MX_15_104",
+                "code": 104,
+                "value_type": "STRING",
+                "description": "Municipio de Tlalnepantla de Baz, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "104",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tlalnepantla de Baz",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TLALNEPANTLA_DE_BAZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Toluca",
+                "value": "MX_15_106",
+                "code": 106,
+                "value_type": "STRING",
+                "description": "Municipio de Toluca, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "106",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Toluca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TOLUCA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tultitlán",
+                "value": "MX_15_109",
+                "code": 109,
+                "value_type": "STRING",
+                "description": "Municipio de Tultitlán, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "109",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tultitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TULTITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuautitlán Izcalli",
+                "value": "MX_15_121",
+                "code": 121,
+                "value_type": "STRING",
+                "description": "Municipio de Cuautitlán Izcalli, México",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "121",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuautitlán Izcalli",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUTITL_N_IZCALLI",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Michoacán de Ocampo",
+            "value": "MX_16",
+            "code": 16,
+            "value_type": "STRING",
+            "description": "Estado de Michoacán de Ocampo, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "16",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Michoacán de Ocampo",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "MICHOAC_N_DE_OCAMPO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Lázaro Cárdenas",
+                "value": "MX_16_052",
+                "code": 52,
+                "value_type": "STRING",
+                "description": "Municipio de Lázaro Cárdenas, Michoacán de Ocampo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "052",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Lázaro Cárdenas",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "L_ZARO_C_RDENAS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Morelia",
+                "value": "MX_16_053",
+                "code": 53,
+                "value_type": "STRING",
+                "description": "Municipio de Morelia, Michoacán de Ocampo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "053",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Morelia",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MORELIA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Uruapan",
+                "value": "MX_16_102",
+                "code": 102,
+                "value_type": "STRING",
+                "description": "Municipio de Uruapan, Michoacán de Ocampo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "102",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Uruapan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "URUAPAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Zamora",
+                "value": "MX_16_108",
+                "code": 108,
+                "value_type": "STRING",
+                "description": "Municipio de Zamora, Michoacán de Ocampo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "108",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Zamora",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ZAMORA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Morelos",
+            "value": "MX_17",
+            "code": 17,
+            "value_type": "STRING",
+            "description": "Estado de Morelos, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "17",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Morelos",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "MORELOS",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Ayala",
+                "value": "MX_17_004",
+                "code": 4,
+                "value_type": "STRING",
+                "description": "Municipio de Ayala, Morelos",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "004",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ayala",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AYALA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuautla",
+                "value": "MX_17_006",
+                "code": 6,
+                "value_type": "STRING",
+                "description": "Municipio de Cuautla, Morelos",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "006",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuautla",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUTLA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuernavaca",
+                "value": "MX_17_007",
+                "code": 7,
+                "value_type": "STRING",
+                "description": "Municipio de Cuernavaca, Morelos",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "007",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuernavaca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUERNAVACA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Emiliano Zapata",
+                "value": "MX_17_008",
+                "code": 8,
+                "value_type": "STRING",
+                "description": "Municipio de Emiliano Zapata, Morelos",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "008",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Emiliano Zapata",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "EMILIANO_ZAPATA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Jiutepec",
+                "value": "MX_17_011",
+                "code": 11,
+                "value_type": "STRING",
+                "description": "Municipio de Jiutepec, Morelos",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "011",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Jiutepec",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "JIUTEPEC",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Nayarit",
+            "value": "MX_18",
+            "code": 18,
+            "value_type": "STRING",
+            "description": "Estado de Nayarit, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "18",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Nayarit",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "NAYARIT",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Acaponeta",
+                "value": "MX_18_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Acaponeta, Nayarit",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Acaponeta",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ACAPONETA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tepic",
+                "value": "MX_18_017",
+                "code": 17,
+                "value_type": "STRING",
+                "description": "Municipio de Tepic, Nayarit",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "017",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tepic",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TEPIC",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Nuevo León",
+            "value": "MX_19",
+            "code": 19,
+            "value_type": "STRING",
+            "description": "Estado de Nuevo León, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "19",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Nuevo León",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "NUEVO_LE_N",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cadereyta Jiménez",
+                "value": "MX_19_009",
+                "code": 9,
+                "value_type": "STRING",
+                "description": "Municipio de Cadereyta Jiménez, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "009",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cadereyta Jiménez",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CADEREYTA_JIM_NEZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "García",
+                "value": "MX_19_018",
+                "code": 18,
+                "value_type": "STRING",
+                "description": "Municipio de García, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "018",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "García",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GARC_A",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "General Escobedo",
+                "value": "MX_19_021",
+                "code": 21,
+                "value_type": "STRING",
+                "description": "Municipio de General Escobedo, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "021",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "General Escobedo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GENERAL_ESCOBEDO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Guadalupe",
+                "value": "MX_19_026",
+                "code": 26,
+                "value_type": "STRING",
+                "description": "Municipio de Guadalupe, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "026",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Guadalupe",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GUADALUPE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Monterrey",
+                "value": "MX_19_039",
+                "code": 39,
+                "value_type": "STRING",
+                "description": "Municipio de Monterrey, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "039",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Monterrey",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MONTERREY",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Pesquería",
+                "value": "MX_19_041",
+                "code": 41,
+                "value_type": "STRING",
+                "description": "Municipio de Pesquería, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "041",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Pesquería",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PESQUER_A",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Nicolás de los Garza",
+                "value": "MX_19_046",
+                "code": 46,
+                "value_type": "STRING",
+                "description": "Municipio de San Nicolás de los Garza, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "046",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Nicolás de los Garza",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_NICOL_S_DE_LOS_GARZA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Hidalgo",
+                "value": "MX_19_047",
+                "code": 47,
+                "value_type": "STRING",
+                "description": "Municipio de Hidalgo, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "047",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Hidalgo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HIDALGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Santa Catarina",
+                "value": "MX_19_048",
+                "code": 48,
+                "value_type": "STRING",
+                "description": "Municipio de Santa Catarina, Nuevo León",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "048",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Santa Catarina",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SANTA_CATARINA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Oaxaca",
+            "value": "MX_20",
+            "code": 20,
+            "value_type": "STRING",
+            "description": "Estado de Oaxaca, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "20",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Oaxaca",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "OAXACA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Salina Cruz",
+                "value": "MX_20_079",
+                "code": 79,
+                "value_type": "STRING",
+                "description": "Municipio de Salina Cruz, Oaxaca",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "079",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Salina Cruz",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SALINA_CRUZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Santa María del Tule",
+                "value": "MX_20_409",
+                "code": 409,
+                "value_type": "STRING",
+                "description": "Municipio de Santa María del Tule, Oaxaca",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "409",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Santa María del Tule",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SANTA_MAR_A_DEL_TULE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Puebla",
+            "value": "MX_21",
+            "code": 21,
+            "value_type": "STRING",
+            "description": "Estado de Puebla, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "21",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Puebla",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "PUEBLA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cuautinchán",
+                "value": "MX_21_040",
+                "code": 40,
+                "value_type": "STRING",
+                "description": "Municipio de Cuautinchán, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "040",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuautinchán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUTINCH_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cuautlancingo",
+                "value": "MX_21_041",
+                "code": 41,
+                "value_type": "STRING",
+                "description": "Municipio de Cuautlancingo, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "041",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cuautlancingo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CUAUTLANCINGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Huauchinango",
+                "value": "MX_21_071",
+                "code": 71,
+                "value_type": "STRING",
+                "description": "Municipio de Huauchinango, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "071",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Huauchinango",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HUAUCHINANGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Puebla",
+                "value": "MX_21_114",
+                "code": 114,
+                "value_type": "STRING",
+                "description": "Municipio de Puebla, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "114",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Puebla",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PUEBLA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Martín Texmelucan",
+                "value": "MX_21_132",
+                "code": 132,
+                "value_type": "STRING",
+                "description": "Municipio de San Martín Texmelucan, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "132",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Martín Texmelucan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_MART_N_TEXMELUCAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Santiago Miahuatlán",
+                "value": "MX_21_149",
+                "code": 149,
+                "value_type": "STRING",
+                "description": "Municipio de Santiago Miahuatlán, Puebla",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "149",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Santiago Miahuatlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SANTIAGO_MIAHUATL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Querétaro",
+            "value": "MX_22",
+            "code": 22,
+            "value_type": "STRING",
+            "description": "Estado de Querétaro, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "22",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Querétaro",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "QUER_TARO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Colón",
+                "value": "MX_22_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Colón, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Colón",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Corregidora",
+                "value": "MX_22_006",
+                "code": 6,
+                "value_type": "STRING",
+                "description": "Municipio de Corregidora, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "006",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Corregidora",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CORREGIDORA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "El Marqués",
+                "value": "MX_22_011",
+                "code": 11,
+                "value_type": "STRING",
+                "description": "Municipio de El Marqués, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "011",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "El Marqués",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "EL_MARQU_S",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Pedro Escobedo",
+                "value": "MX_22_012",
+                "code": 12,
+                "value_type": "STRING",
+                "description": "Municipio de Pedro Escobedo, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "012",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Pedro Escobedo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PEDRO_ESCOBEDO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Querétaro",
+                "value": "MX_22_014",
+                "code": 14,
+                "value_type": "STRING",
+                "description": "Municipio de Querétaro, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "014",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Querétaro",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "QUER_TARO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Juan del Río",
+                "value": "MX_22_016",
+                "code": 16,
+                "value_type": "STRING",
+                "description": "Municipio de San Juan del Río, Querétaro",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "016",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Juan del Río",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_JUAN_DEL_R_O",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Quintana Roo",
+            "value": "MX_23",
+            "code": 23,
+            "value_type": "STRING",
+            "description": "Estado de Quintana Roo, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "23",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Quintana Roo",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "QUINTANA_ROO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cozumel",
+                "value": "MX_23_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Cozumel, Quintana Roo",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cozumel",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COZUMEL",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "San Luis Potosí",
+            "value": "MX_24",
+            "code": 24,
+            "value_type": "STRING",
+            "description": "Estado de San Luis Potosí, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "24",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "San Luis Potosí",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "SAN_LUIS_POTOS",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cerritos",
+                "value": "MX_24_008",
+                "code": 8,
+                "value_type": "STRING",
+                "description": "Municipio de Cerritos, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "008",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cerritos",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CERRITOS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ciudad Valles",
+                "value": "MX_24_013",
+                "code": 13,
+                "value_type": "STRING",
+                "description": "Municipio de Ciudad Valles, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "013",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ciudad Valles",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CIUDAD_VALLES",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Matehuala",
+                "value": "MX_24_020",
+                "code": 20,
+                "value_type": "STRING",
+                "description": "Municipio de Matehuala, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "020",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Matehuala",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MATEHUALA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "San Luis Potosí",
+                "value": "MX_24_028",
+                "code": 28,
+                "value_type": "STRING",
+                "description": "Municipio de San Luis Potosí, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "028",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "San Luis Potosí",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SAN_LUIS_POTOS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tamazunchale",
+                "value": "MX_24_037",
+                "code": 37,
+                "value_type": "STRING",
+                "description": "Municipio de Tamazunchale, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "037",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tamazunchale",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TAMAZUNCHALE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tamuín",
+                "value": "MX_24_040",
+                "code": 40,
+                "value_type": "STRING",
+                "description": "Municipio de Tamuín, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "040",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tamuín",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TAMU_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Villa de Reyes",
+                "value": "MX_24_050",
+                "code": 50,
+                "value_type": "STRING",
+                "description": "Municipio de Villa de Reyes, San Luis Potosí",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "050",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Villa de Reyes",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "VILLA_DE_REYES",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Sinaloa",
+            "value": "MX_25",
+            "code": 25,
+            "value_type": "STRING",
+            "description": "Estado de Sinaloa, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "25",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Sinaloa",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "SINALOA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Ahome",
+                "value": "MX_25_001",
+                "code": 1,
+                "value_type": "STRING",
+                "description": "Municipio de Ahome, Sinaloa",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "001",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ahome",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AHOME",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Culiacán",
+                "value": "MX_25_006",
+                "code": 6,
+                "value_type": "STRING",
+                "description": "Municipio de Culiacán, Sinaloa",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "006",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Culiacán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CULIAC_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Mazatlán",
+                "value": "MX_25_012",
+                "code": 12,
+                "value_type": "STRING",
+                "description": "Municipio de Mazatlán, Sinaloa",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "012",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Mazatlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MAZATL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Salvador Alvarado",
+                "value": "MX_25_015",
+                "code": 15,
+                "value_type": "STRING",
+                "description": "Municipio de Salvador Alvarado, Sinaloa",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "015",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Salvador Alvarado",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "SALVADOR_ALVARADO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Sonora",
+            "value": "MX_26",
+            "code": 26,
+            "value_type": "STRING",
+            "description": "Estado de Sonora, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "26",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Sonora",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "SONORA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Agua Prieta",
+                "value": "MX_26_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Agua Prieta, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Agua Prieta",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "AGUA_PRIETA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cajeme",
+                "value": "MX_26_018",
+                "code": 18,
+                "value_type": "STRING",
+                "description": "Municipio de Cajeme, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "018",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cajeme",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CAJEME",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "La Colorada",
+                "value": "MX_26_021",
+                "code": 21,
+                "value_type": "STRING",
+                "description": "Municipio de La Colorada, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "021",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "La Colorada",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LA_COLORADA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Guaymas",
+                "value": "MX_26_029",
+                "code": 29,
+                "value_type": "STRING",
+                "description": "Municipio de Guaymas, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "029",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Guaymas",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GUAYMAS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Hermosillo",
+                "value": "MX_26_030",
+                "code": 30,
+                "value_type": "STRING",
+                "description": "Municipio de Hermosillo, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "030",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Hermosillo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HERMOSILLO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Magdalena",
+                "value": "MX_26_036",
+                "code": 36,
+                "value_type": "STRING",
+                "description": "Municipio de Magdalena, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "036",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Magdalena",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MAGDALENA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Nacozari de García",
+                "value": "MX_26_041",
+                "code": 41,
+                "value_type": "STRING",
+                "description": "Municipio de Nacozari de García, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "041",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Nacozari de García",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NACOZARI_DE_GARC_A",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Navojoa",
+                "value": "MX_26_042",
+                "code": 42,
+                "value_type": "STRING",
+                "description": "Municipio de Navojoa, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "042",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Navojoa",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NAVOJOA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Nogales",
+                "value": "MX_26_043",
+                "code": 43,
+                "value_type": "STRING",
+                "description": "Municipio de Nogales, Sonora",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "043",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Nogales",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NOGALES",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Tabasco",
+            "value": "MX_27",
+            "code": 27,
+            "value_type": "STRING",
+            "description": "Estado de Tabasco, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "27",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Tabasco",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "TABASCO",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Cárdenas",
+                "value": "MX_27_002",
+                "code": 2,
+                "value_type": "STRING",
+                "description": "Municipio de Cárdenas, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "002",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cárdenas",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "C_RDENAS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Centro",
+                "value": "MX_27_004",
+                "code": 4,
+                "value_type": "STRING",
+                "description": "Municipio de Centro, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "004",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Centro",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CENTRO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Comalcalco",
+                "value": "MX_27_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Comalcalco, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Comalcalco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COMALCALCO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Huimanguillo",
+                "value": "MX_27_008",
+                "code": 8,
+                "value_type": "STRING",
+                "description": "Municipio de Huimanguillo, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "008",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Huimanguillo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HUIMANGUILLO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Macuspana",
+                "value": "MX_27_012",
+                "code": 12,
+                "value_type": "STRING",
+                "description": "Municipio de Macuspana, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "012",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Macuspana",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MACUSPANA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Nacajuca",
+                "value": "MX_27_013",
+                "code": 13,
+                "value_type": "STRING",
+                "description": "Municipio de Nacajuca, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "013",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Nacajuca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NACAJUCA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Paraíso",
+                "value": "MX_27_014",
+                "code": 14,
+                "value_type": "STRING",
+                "description": "Municipio de Paraíso, Tabasco",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "014",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Paraíso",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PARA_SO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Tamaulipas",
+            "value": "MX_28",
+            "code": 28,
+            "value_type": "STRING",
+            "description": "Estado de Tamaulipas, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "28",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Tamaulipas",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "TAMAULIPAS",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Altamira",
+                "value": "MX_28_003",
+                "code": 3,
+                "value_type": "STRING",
+                "description": "Municipio de Altamira, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "003",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Altamira",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ALTAMIRA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ciudad Madero",
+                "value": "MX_28_009",
+                "code": 9,
+                "value_type": "STRING",
+                "description": "Municipio de Ciudad Madero, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "009",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ciudad Madero",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CIUDAD_MADERO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Llera",
+                "value": "MX_28_019",
+                "code": 19,
+                "value_type": "STRING",
+                "description": "Municipio de Llera, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "019",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Llera",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "LLERA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "El Mante",
+                "value": "MX_28_021",
+                "code": 21,
+                "value_type": "STRING",
+                "description": "Municipio de El Mante, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "021",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "El Mante",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "EL_MANTE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Matamoros",
+                "value": "MX_28_022",
+                "code": 22,
+                "value_type": "STRING",
+                "description": "Municipio de Matamoros, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "022",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Matamoros",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MATAMOROS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Nuevo Laredo",
+                "value": "MX_28_027",
+                "code": 27,
+                "value_type": "STRING",
+                "description": "Municipio de Nuevo Laredo, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "027",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Nuevo Laredo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "NUEVO_LAREDO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Reynosa",
+                "value": "MX_28_032",
+                "code": 32,
+                "value_type": "STRING",
+                "description": "Municipio de Reynosa, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "032",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Reynosa",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "REYNOSA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Victoria",
+                "value": "MX_28_041",
+                "code": 41,
+                "value_type": "STRING",
+                "description": "Municipio de Victoria, Tamaulipas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "041",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Victoria",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "VICTORIA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Tlaxcala",
+            "value": "MX_29",
+            "code": 29,
+            "value_type": "STRING",
+            "description": "Estado de Tlaxcala, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "29",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Tlaxcala",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "TLAXCALA",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Apizaco",
+                "value": "MX_29_005",
+                "code": 5,
+                "value_type": "STRING",
+                "description": "Municipio de Apizaco, Tlaxcala",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "005",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Apizaco",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "APIZACO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tetla de la Solidaridad",
+                "value": "MX_29_031",
+                "code": 31,
+                "value_type": "STRING",
+                "description": "Municipio de Tetla de la Solidaridad, Tlaxcala",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "031",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tetla de la Solidaridad",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TETLA_DE_LA_SOLIDARIDAD",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Xaloztoc",
+                "value": "MX_29_039",
+                "code": 39,
+                "value_type": "STRING",
+                "description": "Municipio de Xaloztoc, Tlaxcala",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "039",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Xaloztoc",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "XALOZTOC",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Veracruz de Ignacio de la Llave",
+            "value": "MX_30",
+            "code": 30,
+            "value_type": "STRING",
+            "description": "Estado de Veracruz de Ignacio de la Llave, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "30",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Veracruz de Ignacio de la Llave",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "VERACRUZ_DE_IGNACIO_DE_LA_LLAVE",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Apazapan",
+                "value": "MX_30_017",
+                "code": 17,
+                "value_type": "STRING",
+                "description": "Municipio de Apazapan, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "017",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Apazapan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "APAZAPAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Boca del Río",
+                "value": "MX_30_028",
+                "code": 28,
+                "value_type": "STRING",
+                "description": "Municipio de Boca del Río, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "028",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Boca del Río",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "BOCA_DEL_R_O",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cerro Azul",
+                "value": "MX_30_034",
+                "code": 34,
+                "value_type": "STRING",
+                "description": "Municipio de Cerro Azul, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "034",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cerro Azul",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "CERRO_AZUL",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Coatzacoalcos",
+                "value": "MX_30_039",
+                "code": 39,
+                "value_type": "STRING",
+                "description": "Municipio de Coatzacoalcos, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "039",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Coatzacoalcos",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COATZACOALCOS",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Cosoleacaque",
+                "value": "MX_30_048",
+                "code": 48,
+                "value_type": "STRING",
+                "description": "Municipio de Cosoleacaque, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "048",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Cosoleacaque",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "COSOLEACAQUE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Hidalgotitlán",
+                "value": "MX_30_070",
+                "code": 70,
+                "value_type": "STRING",
+                "description": "Municipio de Hidalgotitlán, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "070",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Hidalgotitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "HIDALGOTITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Ixtaczoquitlán",
+                "value": "MX_30_085",
+                "code": 85,
+                "value_type": "STRING",
+                "description": "Municipio de Ixtaczoquitlán, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "085",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Ixtaczoquitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "IXTACZOQUITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Medellín de Bravo",
+                "value": "MX_30_105",
+                "code": 105,
+                "value_type": "STRING",
+                "description": "Municipio de Medellín de Bravo, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "105",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Medellín de Bravo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MEDELL_N_DE_BRAVO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Minatitlán",
+                "value": "MX_30_108",
+                "code": 108,
+                "value_type": "STRING",
+                "description": "Municipio de Minatitlán, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "108",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Minatitlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MINATITL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Orizaba",
+                "value": "MX_30_118",
+                "code": 118,
+                "value_type": "STRING",
+                "description": "Municipio de Orizaba, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "118",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Orizaba",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "ORIZABA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Perote",
+                "value": "MX_30_128",
+                "code": 128,
+                "value_type": "STRING",
+                "description": "Municipio de Perote, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "128",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Perote",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PEROTE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Poza Rica de Hidalgo",
+                "value": "MX_30_131",
+                "code": 131,
+                "value_type": "STRING",
+                "description": "Municipio de Poza Rica de Hidalgo, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "131",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Poza Rica de Hidalgo",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "POZA_RICA_DE_HIDALGO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tierra Blanca",
+                "value": "MX_30_174",
+                "code": 174,
+                "value_type": "STRING",
+                "description": "Municipio de Tierra Blanca, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "174",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tierra Blanca",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TIERRA_BLANCA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tihuatlán",
+                "value": "MX_30_175",
+                "code": 175,
+                "value_type": "STRING",
+                "description": "Municipio de Tihuatlán, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "175",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tihuatlán",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TIHUATL_N",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Tuxpan",
+                "value": "MX_30_189",
+                "code": 189,
+                "value_type": "STRING",
+                "description": "Municipio de Tuxpan, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "189",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Tuxpan",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "TUXPAN",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Veracruz",
+                "value": "MX_30_193",
+                "code": 193,
+                "value_type": "STRING",
+                "description": "Municipio de Veracruz, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "193",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Veracruz",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "VERACRUZ",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Uxpanapa",
+                "value": "MX_30_210",
+                "code": 210,
+                "value_type": "STRING",
+                "description": "Municipio de Uxpanapa, Veracruz de Ignacio de la Llave",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "210",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Uxpanapa",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "UXPANAPA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Yucatán",
+            "value": "MX_31",
+            "code": 31,
+            "value_type": "STRING",
+            "description": "Estado de Yucatán, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "31",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Yucatán",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "YUCAT_N",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Mérida",
+                "value": "MX_31_050",
+                "code": 50,
+                "value_type": "STRING",
+                "description": "Municipio de Mérida, Yucatán",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "050",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Mérida",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "M_RIDA",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Progreso",
+                "value": "MX_31_059",
+                "code": 59,
+                "value_type": "STRING",
+                "description": "Municipio de Progreso, Yucatán",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "059",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Progreso",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "PROGRESO",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Zacatecas",
+            "value": "MX_32",
+            "code": 32,
+            "value_type": "STRING",
+            "description": "Estado de Zacatecas, México",
+            "temporal_value": null,
+            "aliases": [
+              {
+                "value": "32",
+                "value_type": "NUMBER",
+                "description": "Clave INEGI del estado"
+              },
+              {
+                "value": "Zacatecas",
+                "value_type": "STRING",
+                "description": "Nombre oficial"
+              },
+              {
+                "value": "ZACATECAS",
+                "value_type": "STRING",
+                "description": "Nombre en UPPER_SNAKE"
+              }
+            ],
+            "children": [
+              {
+                "name": "Guadalupe",
+                "value": "MX_32_017",
+                "code": 17,
+                "value_type": "STRING",
+                "description": "Municipio de Guadalupe, Zacatecas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "017",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Guadalupe",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "GUADALUPE",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "Mazapil",
+                "value": "MX_32_026",
+                "code": 26,
+                "value_type": "STRING",
+                "description": "Municipio de Mazapil, Zacatecas",
+                "temporal_value": null,
+                "aliases": [
+                  {
+                    "value": "026",
+                    "value_type": "NUMBER",
+                    "description": "Clave INEGI del municipio"
+                  },
+                  {
+                    "value": "Mazapil",
+                    "value_type": "STRING",
+                    "description": "Nombre oficial"
+                  },
+                  {
+                    "value": "MAZAPIL",
+                    "value_type": "STRING",
+                    "description": "Nombre en UPPER_SNAKE"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dimensión Temporal — Años de Reporte",
+    "value": "TEMPORAL_ANIO",
+    "catalog_type": "TEMPORAL",
+    "description": "Años calendario presentes en los reportes de emisiones RETC",
+    "items": [
+      {
+        "name": "2004",
+        "value": "Y2004",
+        "code": 2004,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2004",
+        "temporal_value": "2004-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2004",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2004",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2004",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2005",
+        "value": "Y2005",
+        "code": 2005,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2005",
+        "temporal_value": "2005-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2005",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2005",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2005",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2006",
+        "value": "Y2006",
+        "code": 2006,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2006",
+        "temporal_value": "2006-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2006",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2006",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2006",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2007",
+        "value": "Y2007",
+        "code": 2007,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2007",
+        "temporal_value": "2007-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2007",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2007",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2007",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2008",
+        "value": "Y2008",
+        "code": 2008,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2008",
+        "temporal_value": "2008-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2008",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2008",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2008",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2009",
+        "value": "Y2009",
+        "code": 2009,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2009",
+        "temporal_value": "2009-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2009",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2009",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2009",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2010",
+        "value": "Y2010",
+        "code": 2010,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2010",
+        "temporal_value": "2010-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2010",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2010",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2010",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2011",
+        "value": "Y2011",
+        "code": 2011,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2011",
+        "temporal_value": "2011-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2011",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2011",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2011",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2012",
+        "value": "Y2012",
+        "code": 2012,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2012",
+        "temporal_value": "2012-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2012",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2012",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2012",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2013",
+        "value": "Y2013",
+        "code": 2013,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2013",
+        "temporal_value": "2013-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2013",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2013",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2013",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2014",
+        "value": "Y2014",
+        "code": 2014,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2014",
+        "temporal_value": "2014-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2014",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2014",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2014",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2015",
+        "value": "Y2015",
+        "code": 2015,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2015",
+        "temporal_value": "2015-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2015",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2015",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2015",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2016",
+        "value": "Y2016",
+        "code": 2016,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2016",
+        "temporal_value": "2016-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2016",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2016",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2016",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2017",
+        "value": "Y2017",
+        "code": 2017,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2017",
+        "temporal_value": "2017-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2017",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2017",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2017",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2018",
+        "value": "Y2018",
+        "code": 2018,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2018",
+        "temporal_value": "2018-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2018",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2018",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2018",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2019",
+        "value": "Y2019",
+        "code": 2019,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2019",
+        "temporal_value": "2019-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2019",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2019",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2019",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2020",
+        "value": "Y2020",
+        "code": 2020,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2020",
+        "temporal_value": "2020-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2020",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2020",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2020",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2021",
+        "value": "Y2021",
+        "code": 2021,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2021",
+        "temporal_value": "2021-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2021",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2021",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2021",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2022",
+        "value": "Y2022",
+        "code": 2022,
+        "value_type": "DATETIME",
+        "description": "Año de reporte 2022",
+        "temporal_value": "2022-01-01T00:00:00+00:00",
+        "aliases": [
+          {
+            "value": "2022",
+            "value_type": "NUMBER",
+            "description": "Año como entero"
+          },
+          {
+            "value": "AÑO_2022",
+            "value_type": "STRING",
+            "description": "Etiqueta en español"
+          },
+          {
+            "value": "YEAR_2022",
+            "value_type": "STRING",
+            "description": "Etiqueta en inglés"
+          }
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "Sustancias Químicas RETC",
+    "value": "SUSTANCIA_RETC",
+    "catalog_type": "INTEREST",
+    "description": "Sustancias químicas reportadas en el RETC con CAS y grupo IARC",
+    "items": [
+      {
+        "name": "Benceno",
+        "value": "BENCENO",
+        "code": 1,
+        "value_type": "STRING",
+        "description": "Benceno — CAS 71-43-2, Grupo IARC 1",
+        "temporal_value": null,
+        "aliases": [
+          {
+            "value": "71-43-2",
+            "value_type": "STRING",
+            "description": "Número CAS"
+          },
+          {
+            "value": "IARC_1",
+            "value_type": "STRING",
+            "description": "Clasificación IARC"
+          },
+          {
+            "value": "benceno",
+            "value_type": "STRING",
+            "description": "Nombre en minúsculas"
+          }
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "Umbrales Normativos NOM-RETC",
+    "value": "NOM_UMBRAL_RETC",
+    "catalog_type": "REFERENCE",
+    "description": "Umbrales de reporte obligatorio definidos por la NOM para el RETC",
+    "items": [
+      {
+        "name": "Umbral NOM-EYT (500.0 kg/año)",
+        "value": "NOM_EYT_500_0",
+        "code": 1,
+        "value_type": "NUMBER",
+        "description": "Umbral de reporte NOM — Emisiones y Transferencias",
+        "temporal_value": null,
+        "aliases": [
+          {
+            "value": "500.0",
+            "value_type": "NUMBER",
+            "description": "Valor en kg/año"
+          },
+          {
+            "value": "500.0 kg/año",
+            "value_type": "STRING",
+            "description": "Valor con unidad"
+          },
+          {
+            "value": "NOM_EYT",
+            "value_type": "STRING",
+            "description": "Clave de norma"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Umbral NOM-MPU (2500.0 kg/año)",
+        "value": "NOM_MPU_2500_0",
+        "code": 2,
+        "value_type": "NUMBER",
+        "description": "Umbral de reporte NOM — Manejo, Procesamiento y Uso",
+        "temporal_value": null,
+        "aliases": [
+          {
+            "value": "2500.0",
+            "value_type": "NUMBER",
+            "description": "Valor en kg/año"
+          },
+          {
+            "value": "2500.0 kg/año",
+            "value_type": "STRING",
+            "description": "Valor con unidad"
+          },
+          {
+            "value": "NOM_MPU",
+            "value_type": "STRING",
+            "description": "Clave de norma"
+          }
+        ],
+        "children": []
+      }
+    ]
+  }
+]
