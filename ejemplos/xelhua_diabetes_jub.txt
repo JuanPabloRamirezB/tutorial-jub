@@ -1,0 +1,85 @@
+xelhua_diabetes_jub.py — Descripción general
+==============================================
+
+Propósito
+---------
+Integra la plataforma Xelhua (ejecución de flujos de análisis) con JUB
+(plataforma de indexación y observación de datos científicos). Toma el
+dataset de diabetes Dataset2.csv, lo registra en JUB, ejecuta un flujo
+de análisis en Xelhua y publica los resultados de vuelta en JUB.
+
+
+Pasos del flujo (en orden de ejecución)
+----------------------------------------
+
+1. CONECTAR
+   Se autentica simultáneamente en JUB (API REST) y en Xelhua (servidor
+   remoto). Carga el mapa de imágenes Docker de los Building Blocks desde
+   resources.json si está disponible.
+
+2. CATÁLOGOS
+   Prepara los catálogos de clasificación en JUB:
+   - SPATIAL: reutiliza el catálogo "Entidades Federativas" ya existente
+     en el servidor y extrae el item "NACIONAL".
+   - INTEREST: crea el catálogo "Dataset2 — Variables" con un item por
+     cada columna del CSV (excepto NSEQN). Si el catálogo ya existe lo
+     reutiliza leyendo sus items del servidor.
+   El item_index resultante mapea nombre_columna → nombre_columna para
+   que los records muestren nombres legibles en lugar de IDs internos.
+
+3. OBSERVATORY
+   Crea (o reutiliza) el observatory "obs_xelhua_diabetes" en JUB con
+   metadatos de tipo "sink". Le enlaza los catálogos SPATIAL e INTEREST
+   a los niveles 0 y 2 respectivamente.
+
+4. DATASOURCE
+   Registra el CSV de entrada como DataSource en JUB bajo el nombre
+   "xel-ds-examples-dataset2". Luego enlaza ese DataSource al observatory
+   para que quede referenciado como origen de los datos.
+
+5. DATARECORDS (ingestión)
+   Lee el CSV fila a fila y construye un DataRecord por fila:
+   - record_id  : "diabetes-{NSEQN}"
+   - spatial_id : "NACIONAL"
+   - temporal_id: "2024-01-01T00:00:00" (fijo, fecha de referencia)
+   - interest_ids: columnas categóricas (GENDER, ETHNIC, DIAGNOSED, CYCLE)
+   - numerical_interest_ids: resto de columnas numéricas con su valor
+   Los records se envían en lotes de 200 filas para no saturar la API.
+
+6. RECUPERAR DAG DE XELHUA
+   Obtiene la solución por su token desde Xelhua. Extrae el DAG (grafo
+   dirigido acíclico de Building Blocks) y lo normaliza a una lista plana
+   de nodos ordenados para poder crear los Stages en JUB.
+
+7. INDEXAR SERVICE EN JUB
+   Crea un Service en JUB que representa la solución Xelhua:
+   - Un BuildingBlock por nodo del DAG (nombre + imagen Docker)
+   - Un Pattern por nodo (tarea y patrón de ejecución)
+   - Un Stage por nodo enlazando fuente y destino
+   - Un Workflow que agrupa todos los Stages
+   Si el Service ya existe, lo reutiliza sin duplicarlo.
+
+8. ENLAZAR SERVICE → OBSERVATORY
+   Registra la relación entre el Service (flujo de análisis) y el
+   observatory (colección de resultados) en JUB.
+
+9. EJECUTAR EN XELHUA
+   Despliega el DAG en Xelhua (deploy), espera el boot de los
+   contenedores Docker (45 s por defecto), lanza la ejecución sobre
+   Dataset2.csv y espera hasta 300 s. Descarga todos los archivos de
+   resultado al directorio temporal local.
+
+10. PRODUCTS DE RESULTADO
+    Por cada archivo descargado:
+    - Si es un ZIP, lo descomprime y procesa cada archivo interno por
+      separado.
+    - Crea un Product en el observatory de JUB por cada archivo.
+    - Sube el archivo al Product (upload binario).
+
+
+Archivo de limpieza
+-------------------
+cleanup_diabetes_jub.py elimina en orden inverso todos los recursos
+creados: Products → Observatory → Services → DataSources → Catálogo INTEREST.
+No elimina "Entidades Federativas" por ser un catálogo preexistente
+compartido con otros flujos.
