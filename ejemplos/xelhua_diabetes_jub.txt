@@ -1,5 +1,6 @@
 xelhua_diabetes_jub.py — Descripción general
 ==============================================
+Video: https://cinvestav365-my.sharepoint.com/:v:/g/personal/juanpablo_ramirez_cinvestav_mx/IQD_jnUy0RIlS4r_Xv0ZEaItAVktCTNLGkFUX9B22RclGMg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9id9Kl
 
 Propósito
 ---------
