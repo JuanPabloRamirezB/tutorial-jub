@@ -59,7 +59,7 @@ JUB_URL  = os.environ.get("JUB_API_URL",  "http://localhost:5000")
 JUB_USER = os.environ.get("JUB_USERNAME", "invitado")
 JUB_PASS = os.environ.get("JUB_PASSWORD", "invitado")
 
-DATA_RECORDS_FILE = Path("preparacion_datos/data_records.json")
+DATA_RECORDS_FILE = Path("./preparacion_datos/data_records.json")
 STATE_FILE        = Path(".state.json")
 
 DATASOURCE = {

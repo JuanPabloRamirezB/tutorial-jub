@@ -21,6 +21,7 @@ Ejecutar:
 
 import asyncio
 import os
+import requests
 
 from jub.client.v2 import JubClientBuilder
 
@@ -49,6 +50,21 @@ async def main():
     client = result.unwrap()
     print(f"\n  Conectado correctamente")
     print(f"  user_id : {client.user_id}")
+
+    # ── Consultar información del usuario actual V2 ────────
+    try:
+        auth_res = requests.post(
+            f"{JUB_URL}/api/v2/users/auth",
+            json={"username": JUB_USER, "password": JUB_PASS, "scope": "jub", "expiration": "1h", "renew_token": False},
+            headers={"Content-Type": "application/json"}
+        )
+        if auth_res.status_code == 200:
+            auth_data = auth_res.json()
+            secret_key = auth_data.get("temporal_secret_key")
+            profile = auth_data.get("user_profile", {})
+            print(f"  Usuario activo : {profile.get('username')} ({profile.get('email')})")
+    except Exception:
+        pass
 
     # ── Verificar acceso a los recursos principales ───────────────
     print("\n── Recursos disponibles ─────────────────────────────")

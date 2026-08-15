@@ -58,7 +58,7 @@ JUB_USER = os.environ.get("JUB_USERNAME", "invitado")
 JUB_PASS = os.environ.get("JUB_PASSWORD", "invitado")
 
 STATE_FILE    = Path(".state.json")
-CSV_FILE      = Path("preparacion_datos/emisiones_benceno.csv")
+CSV_FILE      = Path("./preparacion_datos/emisiones_benceno.csv")
 
 
 def section(title: str):
